@@ -1,12 +1,11 @@
 {
-  "headline": "Coaching plans",
-  "intro": "Every plan is built around your goals, your schedule and your data, delivered through TrainingPeaks. Month-to-month, cancel anytime, no setup fees, and every plan starts with a free intro call.",
+  "addons_intro": "Not ready for ongoing coaching? Start with a single session.",
   "plans": [
     {
       "name": "Foundational Fitness",
       "price": 99,
       "period": "month",
-      "summary": "Build your cycling foundation with structured training.",
+      "summary": "For those new to cycling, build your cycling foundation with structured training.",
       "featured": false,
       "features": [
         "Fitness assessment & baseline testing",
@@ -48,8 +47,7 @@
       ]
     }
   ],
-  "addons_heading": "One-off sessions",
-  "addons_intro": "Not ready for ongoing coaching? Start with a single session.",
+  "intro": "Every plan is built around your goals, your schedule and your data, delivered through TrainingPeaks. Month-to-month, cancel anytime, no setup fees, and every plan starts with a free intro call.",
   "addons": [
     {
       "name": "FTP test & zones",
@@ -67,7 +65,7 @@
       "text": "Position review for comfort, power and aerodynamics, in person in Austin or by video."
     }
   ],
-  "faq_heading": "Questions riders ask",
+  "headline": "Coaching plans",
   "faq": [
     {
       "question": "Do you coach beginners?",
@@ -90,6 +88,8 @@
       "answer": "Yes. Plans are month-to-month. You can move up, move down or stop at the start of any month."
     }
   ],
+  "addons_heading": "One-off sessions",
+  "faq_heading": "Questions riders ask",
   "referral": {
     "enabled": true,
     "heading": "Ride with a friend, get a month free",
