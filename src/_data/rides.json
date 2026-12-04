@@ -1,9 +1,4 @@
 {
-  "headline": "Ride with me",
-  "intro": "Riding together is the best way to meet me, see how I coach and get faster. Here's where you'll find me most weeks. Everyone who can hold a wheel is welcome.",
-  "image": "/assets/images/site/rides.jpg",
-  "image_alt": "A group of cyclists riding together on an open road",
-  "weekly_heading": "Weekly rides",
   "weekly": [
     {
       "name": "Hill Climbers ride",
@@ -15,7 +10,7 @@
     },
     {
       "name": "Violet Crown TnT ride",
-      "day": "Tuesdays",
+      "day": "Thursdays",
       "time": "7:00am",
       "place": "Mellow Johnny's, Austin",
       "text": "Violet Crown club ride.",
@@ -30,11 +25,16 @@
       "link": ""
     }
   ],
-  "special_heading": "Special rides & events",
-  "special": [],
+  "weekly_heading": "Weekly rides",
+  "image_alt": "A group of cyclists riding together on an open road",
+  "intro": "Riding together is the best way to meet me, see how I coach and get faster. Here's where you'll find me most weeks. Everyone who can hold a wheel is welcome.",
+  "strava_text": "Join the Velo-Savvy Strava club to see ride details, routes and last-minute changes.",
   "photo": "/assets/images/site/mark-group-ride.jpg",
-  "photo_alt": "Mark Duroy in a red Velo-Savvy jersey following a group of riders around a bend on a sunny road",
+  "headline": "Ride with me",
   "photo_heading": "Look for the red jersey",
+  "special": [],
   "photo_text": "I'm usually somewhere in the group in Velo-Savvy kit. Come and say hello: I'm always happy to talk training, pacing or anything else on the road.",
-  "strava_text": "Join the Velo-Savvy Strava club to see ride details, routes and last-minute changes."
+  "image": "/assets/images/site/rides.jpg",
+  "special_heading": "Special rides & events",
+  "photo_alt": "Mark Duroy in a red Velo-Savvy jersey following a group of riders around a bend on a sunny road"
 }
